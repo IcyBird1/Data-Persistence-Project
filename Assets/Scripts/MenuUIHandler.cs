@@ -2,6 +2,7 @@ using System.Data;
 using TMPro;
 using UnityEditor;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class MenuUIHandler : MonoBehaviour
 {
@@ -27,6 +28,8 @@ public class MenuUIHandler : MonoBehaviour
             string enteredName = nameInput.text;
             MenuManager.Instance.currentPlayer = string.IsNullOrWhiteSpace(enteredName) ? "Player" : enteredName;
         }
+
+        SceneManager.LoadScene("main");
     }
 
     public void Exit()
